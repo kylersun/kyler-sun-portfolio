@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kyler Sun · Marketing and AI Video Portfolio</title>
+<meta name="claude:search" content="A one-page work portfolio for a marketing producer. It opens with a silent video reel, then shows anonymized video ad case studies with short playable clips, the production process with a cost chart drawn to scale, and content and search projects. A clean white page marked up in red pen: a hand-drawn underline, a circle and short handwritten notes. Also called a resume portfolio or case study page.">
+<link rel="artifact-thumbnail" href="media/reel.jpg">
+<meta name="description" content="Video ads, content and search. Made with AI, checked by hand.">
+<meta property="og:title" content="Kyler Sun · Marketing and AI Video Portfolio">
+<meta property="og:description" content="Video ads, content and search. Made with AI, checked by hand.">
+<meta property="og:type" content="website">
+<!--
+  HOW TO EDIT THIS PAGE
+  One file. The style block is first, the content is in <body>, a small script is last.
+  Clips and stills are in the media/ folder beside this file and are linked by relative path.
+
+  Find a part of the page by searching for its marker:
+    [HEADER]    the top bar: section links and the Contact button
+    [HERO]      the name as the big headline with the title under it and the photo to its right
+                (search for WHO), the tagline and intro,
+                the silent reel, four quick facts.
+                The photo is media/photo.jpg; until that file exists the box shows "Your photo".
+    [VIDEO]     case studies. To add one, copy the block marked TEMPLATE: CASE
+    [PROCESS]   the four rungs with their cost bars, the audit result, how AI fits in
+    [BEYOND]    content and search work. To add one, copy the block marked TEMPLATE: ROW
+    [TOOLS]     the tools line
+    [FOOTER]    contact line and the two notes
+
+  Blue pen marks are small inline SVGs with class="pen". Handwritten notes use class="hand".
+  The PDF is this same page printed (see the @media print block); EDITING.md has the command.
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Mynerve&display=swap" rel="stylesheet">
+<style>
+:root {
+  /* Idea: "Made with AI, checked by hand." The page is clean and precise (the AI half) and marked up in
+     red pen (the hand half): an underline, a circle and a few short margin notes.
+     One pen colour. Everything else is ink on white. Left-aligned, wide, with the work moving at the top. */
+  --bg: #FFFFFF;
+  --panel: #F3F4F6;
+  --ink: #111318;
+  --text: #3C414A;
+  --muted: #696F79;
+  --line: #E2E4E9;
+  --pen: #D1242F;
+  --shadow: 0 30px 70px -30px rgba(17, 19, 24, 0.38);
+  --font-display: "Bricolage Grotesque", "Segoe UI Variable Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --font-body: "Figtree", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --font-hand: "Mynerve", "Segoe Print", "Bradley Hand", "Comic Sans MS", cursive;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0E1013;
+    --panel: #181B20;
+    --ink: #F3F4F6;
+    --text: #C6CAD2;
+    --muted: #959BA6;
+    --line: #292D35;
+    --pen: #FF7B72;
+    --shadow: 0 30px 70px -30px rgba(0, 0, 0, 0.8);
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0E1013;
+  --panel: #181B20;
+  --ink: #F3F4F6;
+  --text: #C6CAD2;
+  --muted: #959BA6;
+  --line: #292D35;
+  --pen: #FF7B72;
+  --shadow: 0 30px 70px -30px rgba(0, 0, 0, 0.8);
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 17px;
+  line-height: 1.6;
+}
+img, video { max-width: 100%; display: block; }
+a { color: inherit; }
+a:focus-visible, button:focus-visible, video:focus-visible { outline: 2px solid var(--pen); outline-offset: 3px; border-radius: 6px; }
+p { margin: 0; }
+ul, ol, dl, dd, figure { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+h1, h2, h3 { margin: 0; font-family: var(--font-display); font-weight: 600; color: var(--ink); text-wrap: balance; }
+
+.page { max-width: 1128px; margin: 0 auto; padding: 0 24px 88px; }
+
+.eyebrow { font-size: 12.5px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+.todo { outline: 1px dashed var(--muted); outline-offset: 4px; border-radius: 3px; }
+
+/* ---------- the pen ---------- */
+.pen { fill: none; stroke: var(--pen); stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; overflow: visible; }
+.pen path { vector-effect: non-scaling-stroke; }
+.hand { font-family: var(--font-hand); color: var(--pen); font-size: 23px; line-height: 1.15; font-weight: 400; letter-spacing: 0; }
+.hand-note { display: inline-flex; align-items: center; gap: 10px; transform: rotate(-2deg); }
+.hand-note svg { width: 52px; height: auto; flex: none; }
+
+.underlined, .circled { position: relative; display: inline-block; white-space: nowrap; }
+.underlined svg { position: absolute; left: -1.5%; bottom: -0.17em; width: 103%; height: 0.3em; }
+.circled svg { position: absolute; left: -0.26em; top: -0.12em; width: calc(100% + 0.52em); height: calc(100% + 0.24em); }
+@media (prefers-reduced-motion: no-preference) {
+  .draw { animation: wipe 0.9s cubic-bezier(0.6, 0.1, 0.3, 1) 0.45s backwards; }
+}
+@keyframes wipe {
+  from { clip-path: inset(-40% 105% -40% -5%); }
+  to { clip-path: inset(-40% -5% -40% -5%); }
+}
+
+/* ---------- top bar ---------- */
+.top { display: flex; align-items: center; justify-content: space-between; gap: 16px 24px; flex-wrap: wrap; padding: 22px 0; }
+.brand { display: inline-flex; align-items: center; gap: 14px; font-weight: 600; color: var(--ink); text-decoration: none; }
+.frames { height: 17px; width: auto; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.links { display: flex; gap: 6px 28px; flex-wrap: wrap; }
+.links a { text-decoration: none; color: var(--text); font-size: 15.5px; }
+.links a:hover { color: var(--ink); text-decoration: underline; text-decoration-color: var(--pen); text-decoration-thickness: 2px; text-underline-offset: 6px; }
+.pill { display: inline-block; text-decoration: none; background: var(--ink); color: var(--bg); font-size: 14.5px; font-weight: 600; padding: 9px 20px; border-radius: 999px; }
+
+/* ---------- opener ---------- */
+.hero { padding-top: 40px; }
+/* who: the photo and the title. The photo is media/photo.jpg; until that file loads, a labelled box shows. */
+.who { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 24px 56px; align-items: center; }
+.photo { position: relative; width: clamp(190px, 25vw, 300px); aspect-ratio: 4 / 5; border-radius: 28px; overflow: hidden; background: var(--panel); display: grid; place-items: center; transform: rotate(2.5deg); margin: 0 10px 6px 0; box-shadow: 0 26px 52px -24px rgba(17, 19, 24, 0.55); }
+.photo:not(.has-photo) { outline: 1px dashed var(--muted); outline-offset: 4px; box-shadow: none; }
+.photo span { font-size: 15px; line-height: 1.3; color: var(--muted); text-align: center; padding: 0 10px; }
+.photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; }
+.photo.has-photo img { opacity: 1; }
+.photo.has-photo span { display: none; }
+.who-text { display: grid; min-width: 0; justify-items: start; }
+/* the name: the biggest thing on the page, with the photo to its right */
+.name { font-size: clamp(44px, 12vw, 148px); line-height: 0.92; letter-spacing: -0.045em; margin-top: 16px; overflow-wrap: break-word; }
+.name .todo { display: inline-block; }
+.role { font-size: 21px; line-height: 1.35; font-weight: 500; color: var(--ink); margin-top: 22px; }
+.hero-row { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 28px 64px; align-items: start; margin-top: 52px; }
+.tagline { font-family: var(--font-display); font-weight: 600; font-size: clamp(27px, 3.9vw, 48px); line-height: 1.06; letter-spacing: -0.028em; word-spacing: 0.03em; color: var(--ink); text-wrap: balance; max-width: 13em; }
+.hero-side { display: grid; gap: 20px; }
+.lede { font-size: 19px; line-height: 1.5; max-width: 33em; }
+.print-only { display: none !important; }
+.reel-note { justify-self: end; align-items: flex-end; margin: 0 28px -6px 0; }
+.reel-note svg { width: 34px; margin-bottom: -14px; }
+
+.reel { margin-top: 26px; }
+.reel-frame { position: relative; border-radius: 28px; overflow: hidden; background: #000; box-shadow: var(--shadow); }
+.reel-frame video { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.reel-toggle { position: absolute; right: 16px; bottom: 16px; font: 600 13.5px/1 var(--font-body); color: #FFFFFF; background: rgba(17, 19, 24, 0.62); border: 1px solid rgba(255, 255, 255, 0.4); border-radius: 999px; padding: 9px 16px; cursor: pointer; }
+.reel-toggle:hover { background: rgba(17, 19, 24, 0.82); }
+figcaption { font-size: 14px; color: var(--muted); margin-top: 12px; line-height: 1.45; }
+figcaption b { color: var(--ink); font-weight: 600; }
+
+.facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 56px; }
+.facts li { display: grid; gap: 6px; align-content: start; padding-top: 18px; border-top: 1px solid var(--line); }
+.facts strong { font-weight: 500; color: var(--ink); font-size: 16.5px; line-height: 1.4; }
+
+/* ---------- sections ---------- */
+section { padding-top: 136px; }
+.sec-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px 64px; align-items: end; margin-bottom: 48px; }
+.sec-head h2 { font-size: clamp(34px, 5.6vw, 66px); line-height: 1; letter-spacing: -0.03em; word-spacing: 0.04em; margin-top: 12px; }
+.sec-intro { font-size: 18px; line-height: 1.5; max-width: 30em; }
+
+/* ---------- case studies ---------- */
+.cases { display: grid; gap: 96px; }
+.case { display: grid; gap: 28px; border-top: 1px solid var(--line); padding-top: 28px; }
+.case-head { display: grid; gap: 16px; justify-items: start; }
+/* the project tag: a small clapperboard slate */
+.idx { display: inline-flex; align-items: stretch; border: 2px solid var(--ink); border-radius: 6px; overflow: hidden; font-size: 13px; font-weight: 600; line-height: 1.3; letter-spacing: 0.02em; color: var(--ink); }
+.idx .stripes { width: 44px; background: repeating-linear-gradient(-45deg, var(--ink) 0 7px, var(--bg) 7px 14px); }
+.idx .slate-text { padding: 6px 12px; }
+.idx b { color: var(--muted); font-weight: 700; }
+.case h3 { font-size: clamp(27px, 3.9vw, 48px); line-height: 1.04; letter-spacing: -0.026em; word-spacing: 0.03em; margin-top: 8px; max-width: 15em; }
+.media { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.media.one { grid-template-columns: minmax(0, 1fr); }
+.clip video, .clip .print-still { width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: 20px; }
+.print-still { display: none; }
+
+.case-cols { display: grid; grid-template-columns: minmax(0, 1fr) 250px; gap: 24px 72px; align-items: start; }
+.case-main { display: grid; gap: 18px; max-width: 41em; }
+.case-lede { font-size: 19.5px; line-height: 1.5; color: var(--ink); }
+.case-side { display: grid; gap: 28px; }
+.meta { display: grid; gap: 14px; font-size: 15px; line-height: 1.45; }
+.meta div { display: grid; gap: 2px; }
+.meta dt { font-size: 12.5px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+.meta dd { color: var(--ink); }
+
+.points { display: grid; gap: 10px; }
+.points li { padding-left: 22px; position: relative; }
+.points li::before { content: ""; position: absolute; left: 0; top: 0.78em; width: 10px; height: 1.5px; background: var(--muted); }
+
+.sizes-row { display: grid; grid-template-columns: minmax(0, 600px) minmax(0, 1fr); gap: 18px 44px; align-items: center; }
+/* column widths follow the three aspect ratios, so the stills share one height at any page width */
+.sizes { display: grid; grid-template-columns: 1.778fr 1fr 0.5625fr; gap: 16px; align-items: end; }
+.sizes img { width: 100%; height: auto; border-radius: 12px; }
+.sizes figcaption { margin-top: 8px; }
+.sizes-side { display: grid; gap: 14px; justify-items: start; }
+.note { color: var(--muted); font-size: 15px; max-width: 30em; }
+
+/* ---------- process ---------- */
+.rungs { border-bottom: 1px solid var(--line); }
+.rung { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 12px 40px; padding: 24px 0 26px; border-top: 1px solid var(--line); align-items: start; }
+.rung h3 { font-size: 28px; line-height: 1.1; letter-spacing: -0.025em; margin-top: 6px; }
+.rung-body { display: grid; gap: 10px; }
+.track { display: flex; align-items: center; gap: 14px; min-height: 32px; }
+.bar { display: block; height: 30px; border-radius: 8px; background: var(--ink); flex: none; }
+.bar.full { flex: 1 1 auto; display: flex; align-items: center; justify-content: flex-end; padding: 0 18px; }
+.bar.full .hand { color: var(--bg); }
+.rung p { color: var(--muted); font-size: 15.5px; max-width: 46em; }
+.scale-note { font-size: 14px; color: var(--muted); margin-top: 14px; }
+
+/* three parts placed by name, so the phone and the PDF can stack them differently */
+.process-cols { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); grid-template-areas: "st audit" "st ai"; gap: 36px 80px; margin-top: 96px; align-items: start; }
+.statement { grid-area: st; font-family: var(--font-display); font-weight: 600; font-size: clamp(28px, 3.8vw, 46px); line-height: 1.1; letter-spacing: -0.026em; word-spacing: 0.03em; color: var(--ink); text-wrap: balance; }
+.statement .circled { margin: 0 0.14em; }
+.audit { grid-area: audit; }
+.ai { grid-area: ai; display: grid; gap: 12px; }
+.ai h3 { font-size: 22px; line-height: 1.25; letter-spacing: -0.02em; }
+
+/* ---------- beyond video ---------- */
+.row { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 16px 80px; padding: 36px 0 40px; border-top: 1px solid var(--line); align-items: start; }
+.row:last-child { border-bottom: 1px solid var(--line); }
+.row h3 { font-size: clamp(24px, 2.9vw, 35px); line-height: 1.08; letter-spacing: -0.03em; margin-top: 12px; max-width: 13em; }
+.row-body { display: grid; gap: 14px; }
+
+/* ---------- tools ---------- */
+.tools { display: flex; flex-wrap: wrap; gap: 4px 0; font-family: var(--font-display); font-weight: 500; font-size: clamp(21px, 2.8vw, 33px); line-height: 1.3; letter-spacing: -0.025em; color: var(--ink); max-width: 27em; }
+.tools li:not(:last-child)::after { content: "/"; color: var(--pen); font-weight: 400; margin: 0 0.42em; }
+
+footer { margin-top: 136px; padding-top: 36px; border-top: 1px solid var(--line); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 28px 64px; align-items: end; }
+.contact { display: grid; gap: 14px; justify-items: start; }
+.contact-line { font-family: var(--font-display); font-weight: 600; font-size: clamp(24px, 3.2vw, 38px); line-height: 1.15; letter-spacing: -0.03em; color: var(--ink); }
+.contact-line a { text-decoration: none; }
+.contact-line a:hover { text-decoration: underline; text-decoration-color: var(--pen); text-decoration-thickness: 3px; text-underline-offset: 7px; }
+.fine { display: grid; gap: 6px; color: var(--muted); font-size: 14.5px; }
+
+/* ---------- small screens ---------- */
+@media screen and (max-width: 900px) {
+  .hero { padding-top: 24px; }
+  .who { gap: 20px 32px; }
+  .photo { border-radius: 22px; }
+  .hero-row, .sec-head, .process-cols, .row, footer { grid-template-columns: minmax(0, 1fr); }
+  .hero-row { margin-top: 28px; }
+  .reel-note { justify-self: start; margin: 4px 0 -8px 8px; }
+  .reel-frame { border-radius: 20px; }
+  .facts { grid-template-columns: minmax(0, 1fr); margin-top: 40px; }
+  section { padding-top: 96px; }
+  .sec-head { margin-bottom: 36px; }
+  .cases { gap: 72px; }
+  .case-cols { grid-template-columns: minmax(0, 1fr); padding-left: 0; }
+  .meta { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 20px; }
+  .sizes-row { grid-template-columns: minmax(0, 1fr); padding-left: 0; }
+  .rung { grid-template-columns: minmax(0, 1fr); }
+  .process-cols { grid-template-areas: "st" "audit" "ai"; gap: 26px; margin-top: 72px; }
+  footer { margin-top: 96px; align-items: start; }
+}
+@media screen and (max-width: 560px) {
+  body { font-size: 16px; }
+  .page { padding: 0 16px 56px; }
+  .links { display: none; }
+  .who { gap: 16px; }
+  .photo { width: 124px; border-radius: 16px; margin: 0 6px 4px 0; }
+  .photo span { font-size: 13px; }
+  .name { margin-top: 10px; }
+  .role { font-size: 17px; margin-top: 12px; }
+  .media { grid-template-columns: minmax(0, 1fr); }
+  .clip video { border-radius: 16px; }
+  .lede { font-size: 18px; }
+  .case-lede { font-size: 18px; }
+  .sizes { gap: 10px; }
+  .hand { font-size: 21px; }
+  .bar.full { padding: 0 12px; }
+}
+
+/* ---------- print (the PDF version) ---------- */
+@page { size: letter; margin: 0.55in; }
+@media print {
+  :root { --bg: #FFFFFF; --panel: #F3F4F6; --ink: #111318; --text: #33373F; --muted: #5E646D; --line: #D8DBE1; --pen: #A8101B; --shadow: none; }
+  /* deeper red and heavier strokes on paper, so thin pen marks read as red rather than pink */
+  .pen { stroke-width: 3.2; }
+  body { font-size: 9.2pt; line-height: 1.42; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .page { max-width: none; padding: 0; }
+  .top, .screen-only, .reel, .reel-note { display: none !important; }
+  .print-only { display: grid !important; }
+  .draw { animation: none; }
+  .eyebrow, .meta dt { font-size: 7pt; }
+  .hand { font-size: 12pt; }
+  .hand-note { gap: 5pt; }
+  .hand-note svg { width: 26pt; }
+  .hero { padding: 0; }
+  .who { gap: 20pt; }
+  .who .eyebrow { display: none; }
+  .photo { width: 80pt; border-radius: 9pt; box-shadow: none; transform: rotate(2deg); margin: 0 5pt 3pt 0; }
+  .photo:not(.has-photo) { outline-offset: 2pt; }
+  .photo span { font-size: 7.6pt; padding: 0 4pt; }
+  .name { font-size: 46pt; margin-top: 0; }
+  .role { font-size: 11pt; margin-top: 8pt; }
+  .who-contact { font-size: 9.6pt; margin-top: 3pt; }
+  .hero-row { grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 24pt; margin-top: 13pt; }
+  .tagline { font-size: 17pt; max-width: none; }
+  .hero-side { gap: 0; }
+  .lede { font-size: 10.4pt; max-width: none; }
+  .facts { margin-top: 14pt; gap: 14pt; }
+  .facts li { padding-top: 8pt; gap: 3pt; }
+  .facts strong { font-size: 8.8pt; }
+  section { padding-top: 17pt; }
+  .sec-head { gap: 4pt 26pt; margin-bottom: 9pt; break-inside: avoid; break-after: avoid; }
+  .sec-head h2 { font-size: 21pt; margin-top: 4pt; word-spacing: 0; white-space: nowrap; }
+  .sec-intro { font-size: 9.6pt; }
+  .cases { gap: 16pt; }
+  .case { gap: 9pt; padding-top: 10pt; }
+  .case:not(:first-child), .row, .rungs, .rung, .statement { break-inside: avoid; }
+  .case-head { gap: 6pt; }
+  .idx { font-size: 7.5pt; border-width: 1pt; border-radius: 3pt; }
+  .idx .stripes { width: 22pt; background: repeating-linear-gradient(-45deg, var(--ink) 0 3.5pt, var(--bg) 3.5pt 7pt); }
+  .idx .slate-text { padding: 2pt 6pt; }
+  .case h3 { font-size: 17pt; margin-top: 4pt; }
+  video { display: none !important; }
+  .print-still { display: block; }
+  .clip .print-still { border-radius: 7pt; }
+  figure { break-inside: avoid; }
+  figcaption { font-size: 7.4pt; margin-top: 4pt; }
+  .media { gap: 10pt; max-width: 330pt; }
+  .media.one { max-width: 186pt; }
+  .case-cols { grid-template-columns: minmax(0, 1fr) 124pt; gap: 10pt 24pt; }
+  .case-main { gap: 8pt; max-width: none; }
+  .case-lede { font-size: 10pt; }
+  .case-side { gap: 10pt; }
+  .meta { gap: 6pt; font-size: 8.4pt; }
+  .points { gap: 4pt; }
+  .points li { padding-left: 12pt; break-inside: avoid; }
+  .points li::before { width: 6pt; height: 0.8pt; }
+  /* on paper the first case puts its three-size stills beside the two clip stills, so it stays on one page */
+  .case:first-child { grid-template-columns: 314pt minmax(0, 1fr); column-gap: 18pt; }
+  .case:first-child .case-head, .case:first-child .case-cols { grid-column: 1 / -1; }
+  .case:first-child .media { grid-column: 1; grid-row: 2; max-width: none; }
+  .case:first-child .sizes-row { grid-column: 2; grid-row: 2; grid-template-columns: minmax(0, 1fr); padding-left: 0; gap: 6pt; align-content: start; }
+  .case:first-child .case-cols { grid-row: 3; }
+  .sizes { gap: 7pt; }
+  .sizes img { border-radius: 4pt; }
+  .sizes figcaption { margin-top: 3pt; }
+  .sizes-side { gap: 5pt; }
+  .note { font-size: 8.2pt; }
+  .rung { grid-template-columns: 96pt minmax(0, 1fr); gap: 4pt 20pt; padding: 4pt 0 5pt; }
+  .rung h3 { font-size: 14pt; margin-top: 2pt; }
+  .rung-body { gap: 4pt; }
+  .track { min-height: 14pt; gap: 7pt; }
+  .bar { height: 13pt; border-radius: 4pt; }
+  .bar.full { padding: 0 9pt; }
+  .rung p, .scale-note { font-size: 8.4pt; }
+  .scale-note { margin-top: 5pt; }
+  /* on paper: the audit line and its paragraph on the left, "How AI fits in" on the right */
+  .process-cols { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); grid-template-areas: "st ai" "audit ai"; gap: 6pt 30pt; margin-top: 10pt; break-inside: avoid; }
+  .statement { font-size: 16pt; }
+  .ai { gap: 4pt; }
+  .ai h3 { font-size: 12pt; }
+  .row { gap: 6pt 30pt; padding: 9pt 0 10pt; }
+  .row h3 { font-size: 14pt; margin-top: 4pt; }
+  .row-body { gap: 5pt; }
+  .tools { font-size: 12.5pt; max-width: none; }
+  footer { margin-top: 12pt; padding-top: 8pt; grid-template-columns: minmax(0, 1fr); gap: 4pt; break-inside: avoid; }
+  .contact { display: none; }
+  .fine { font-size: 7.8pt; gap: 2pt; }
+}
+</style>
+</head>
+<body>
+<div class="page" id="top">
+
+  <!-- [HEADER] -->
+  <nav class="top" aria-label="Sections">
+    <a class="brand" href="#top" aria-label="Top of page">
+      <!-- the three delivered sizes: 16:9, 1:1, 9:16 -->
+      <svg class="frames" viewBox="0 0 74.6 22" aria-hidden="true"><rect x="1.2" y="1.2" width="34.8" height="19.6" rx="3"/><rect x="39.4" y="1.2" width="19.6" height="19.6" rx="3"/><rect x="62.4" y="1.2" width="11" height="19.6" rx="3"/></svg>
+    </a>
+    <div class="links">
+      <a href="#video">Video</a>
+      <a href="#process">Process</a>
+      <a href="#beyond">Content and search</a>
+      <a href="#tools">Tools</a>
+    </div>
+    <a class="pill" href="#contact">Contact</a>
+  </nav>
+
+  <!-- [HERO] -->
+  <header class="hero">
+    <!-- WHO: name and title on the left, photo on the right. Put a portrait at media/photo.jpg (4:5 works best) and it appears here;
+         until that file exists the box shows "Your photo". Change the alt text to "Portrait of <name>". -->
+    <div class="who">
+      <div class="who-text">
+        <p class="eyebrow">Portfolio · 2026</p>
+        <!-- The name is the biggest thing on the page. A long name wraps onto two lines; to keep it on one, lower the size in .name -->
+        <h1 class="name">Kyler Sun</h1>
+        <p class="role">Marketing Intern</p>
+        <p class="who-contact print-only">kylersun44@gmail.com · linkedin.com/in/kyler-sun</p>
+      </div>
+      <div class="photo"><span>Your photo</span><img src="media/photo.jpg" alt="Portrait of Kyler Sun"></div>
+    </div>
+    <div class="hero-row">
+      <p class="tagline">Video ads, content and search. Made with AI, <span class="underlined">checked by hand.<svg class="pen draw" viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><path d="M4 10 C 60 4, 120 14, 178 8 S 262 5, 296 9"/><path d="M40 20 C 98 14, 182 21, 272 16"/></svg></span></p>
+      <div class="hero-side">
+        <p class="lede">I produce video advertising and marketing content for a digital marketing agency. To do this, I built an AI-assisted pipeline that takes each ad from concept to finished files, with a review before every paid step.</p>
+        <p class="hand hand-note reel-note">everyone in this reel is AI-generated <svg class="pen" viewBox="0 0 40 60" aria-hidden="true"><path d="M30 4 C 14 18, 12 36, 18 54"/><path d="M7 43 L 18 55 L 30 44"/></svg></p>
+      </div>
+    </div>
+
+    <figure class="reel">
+      <div class="reel-frame">
+        <video id="reel" autoplay muted loop playsinline preload="auto" poster="media/reel.jpg" src="media/reel.mp4" aria-label="Silent reel: short moments from the ads shown below"></video>
+        <button type="button" class="reel-toggle" id="reel-toggle">Pause reel</button>
+      </div>
+      <figcaption>Excerpts from the campaigns featured below. The reel is silent; full clips play with audio.</figcaption>
+    </figure>
+
+    <ul class="facts">
+      <li><span class="eyebrow">Clients</span><strong>Healthcare, education, commercial trades, legal</strong></li>
+      <li><span class="eyebrow">Formats</span><strong>15 and 30 second ads in 16:9, 1:1 and 9:16</strong></li>
+      <li><span class="eyebrow">Also</span><strong>AI search research, long-form articles, video SEO</strong></li>
+    </ul>
+  </header>
+
+  <!-- ================= [VIDEO] ================= -->
+  <section id="video">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">Video</p>
+        <h2>Selected Video Work</h2>
+      </div>
+      <p class="sec-intro">Selected work from two client accounts in 2026. Client names are withheld, and each clip ends before its branded end card.</p>
+    </div>
+
+    <div class="cases">
+
+      <article class="case">
+        <header class="case-head">
+          <span class="idx"><span class="stripes" aria-hidden="true"></span><span class="slate-text">Project <b>1</b> of 2</span></span>
+          <div>
+            <p class="eyebrow">At-home sleep testing provider</p>
+            <h3>A ten-ad sleep apnea awareness campaign</h3>
+          </div>
+        </header>
+        <div class="media">
+          <figure class="clip">
+            <video controls preload="metadata" playsinline poster="media/sleep-clinic-15s-a.jpg" src="media/sleep-clinic-15s-a.mp4" aria-label="15-second sleep apnea ad told from a wife's point of view"></video>
+            <img class="print-still" src="media/sleep-clinic-15s-a.jpg" alt="A man asleep in bed wearing a small home sleep test device on his hand">
+            <figcaption><b>A spouse's view.</b> 15-second ad, 16:9, end card removed.</figcaption>
+          </figure>
+          <figure class="clip">
+            <video controls preload="metadata" playsinline poster="media/sleep-clinic-15s-b.jpg" src="media/sleep-clinic-15s-b.mp4" aria-label="15-second sleep apnea ad told from an adult daughter's point of view"></video>
+            <img class="print-still" src="media/sleep-clinic-15s-b.jpg" alt="An older man rubbing his forehead at a kitchen table while his adult daughter looks on">
+            <figcaption><b>A daughter's view.</b> 15-second ad, 16:9, end card removed.</figcaption>
+          </figure>
+        </div>
+        <div class="case-cols">
+          <div class="case-main">
+            <p class="case-lede">The campaign targets adults who experience daily fatigue without connecting it to their sleep. Each ad opens on familiar symptoms, then names the condition, and closes with a single, low-commitment next step.</p>
+            <ul class="points">
+              <li>Structured most ads around a single household, giving each 15-second spot two clear characters to follow.</li>
+              <li>Featured the same couples across multiple ads, so the campaign reads as a consistent set of real households.</li>
+              <li>Displayed each symptom as an on-screen label timed to the moment it occurs.</li>
+              <li>Maintained a respectful tone throughout. Because viewers often see themselves in these characters, no one is portrayed as the punchline.</li>
+              <li>Built the brand guidelines into the production workflow, including an automated filter that removes a restricted brand color from footage. The end card cleared the client's legal review.</li>
+            </ul>
+          </div>
+          <aside class="case-side">
+            <dl class="meta">
+              <div><dt>Work</dt><dd>10 ads, 15 and 30 seconds</dd></div>
+              <div><dt>Sizes</dt><dd>16:9, 1:1, 9:16</dd></div>
+              <div><dt>When</dt><dd>Sept to Oct 2026</dd></div>
+              <div><dt>My part</dt><dd>Concept, scripts, casting, AI direction, edit, QA</dd></div>
+            </dl>
+          </aside>
+        </div>
+        <div class="sizes-row">
+          <div class="sizes">
+            <figure><img src="media/size-wide.jpg" alt="The kitchen scene framed wide, caption on one line"><figcaption>16:9</figcaption></figure>
+            <figure><img src="media/size-square.jpg" alt="The same scene framed square, caption on two lines"><figcaption>1:1</figcaption></figure>
+            <figure><img src="media/size-tall.jpg" alt="The same scene framed vertically, caption reset for the tall frame"><figcaption>9:16</figcaption></figure>
+          </div>
+          <div class="sizes-side">
+            <p class="hand hand-note"><svg class="pen" viewBox="0 0 64 30" aria-hidden="true"><path d="M60 8 C 44 22, 26 22, 6 14"/><path d="M17 6 L 5 14 L 16 24"/></svg>its own take, not a crop</p>
+            <p class="note">A single scene in all three delivered formats. The vertical version was generated separately for the 9:16 frame rather than cropped, and captions were reset for each format.</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="case">
+        <header class="case-head">
+          <span class="idx"><span class="stripes" aria-hidden="true"></span><span class="slate-text">Project <b>2</b> of 2</span></span>
+          <div>
+            <p class="eyebrow">International online school</p>
+            <h3>One brand film in four language versions</h3>
+          </div>
+        </header>
+        <div class="media one">
+          <figure class="clip">
+            <video controls preload="metadata" playsinline poster="media/online-school-30s.jpg" src="media/online-school-30s.mp4" aria-label="30-second animated film for an online school, English version"></video>
+            <img class="print-still" src="media/online-school-30s.jpg" alt="A paper-craft coastal city at sunrise with a blue butterfly flying over the rooftops">
+            <figcaption><b>English version.</b> 30-second film, 16:9, end card removed.</figcaption>
+          </figure>
+        </div>
+        <div class="case-cols">
+          <div class="case-main">
+            <p class="case-lede">A six-scene film set in a paper-craft world. A blue butterfly travels from a teacher's window to a child's home, a learning hub and a parent's phone call, connecting each setting into a single story.</p>
+            <ul class="points">
+              <li>Replaced the original paper-plane concept with a butterfly, as aircraft imagery was not appropriate for the region at the time.</li>
+              <li>Retained a single approved English voice-over and produced three additional versions: Arabic, Arabic with English subtitles, and English with a brief Arabic welcome.</li>
+              <li>Designed captions with fixed phrase breaks and a backing panel to keep them legible over the film's white closing scene.</li>
+            </ul>
+          </div>
+          <aside class="case-side">
+            <dl class="meta">
+              <div><dt>Work</dt><dd>30-second animated brand film</dd></div>
+              <div><dt>Versions</dt><dd>English, Arabic, Arabic with English subtitles, English with an Arabic welcome</dd></div>
+              <div><dt>When</dt><dd>Oct to Nov 2026</dd></div>
+              <div><dt>My part</dt><dd>Concept, script, AI direction, edit, localisation</dd></div>
+            </dl>
+          </aside>
+        </div>
+      </article>
+
+      <!-- TEMPLATE: CASE. Copy from <article class="case"> to </article>, paste it above this comment, then change the text.
+           Use class="media" for two clips side by side, class="media one" for a single clip, or delete the media block for no footage.
+      <article class="case">
+        <header class="case-head">
+          <span class="idx"><span class="stripes" aria-hidden="true"></span><span class="slate-text">Project <b>3</b> of 3</span></span>
+          <div>
+            <p class="eyebrow">Kind of client, no names</p>
+            <h3>Title of the work</h3>
+          </div>
+        </header>
+        <div class="media one">
+          <figure class="clip">
+            <video controls preload="metadata" playsinline poster="media/FILE.jpg" src="media/FILE.mp4" aria-label="What the clip is"></video>
+            <img class="print-still" src="media/FILE.jpg" alt="What the still shows">
+            <figcaption><b>Short label.</b> Length, size, end card removed.</figcaption>
+          </figure>
+        </div>
+        <div class="case-cols">
+          <div class="case-main">
+            <p class="case-lede">One or two sentences on the brief and the idea.</p>
+            <ul class="points">
+              <li>One decision you made and why.</li>
+            </ul>
+          </div>
+          <aside class="case-side">
+            <dl class="meta">
+              <div><dt>Work</dt><dd>What was delivered</dd></div>
+              <div><dt>When</dt><dd>Month and year</dd></div>
+              <div><dt>My part</dt><dd>Your role</dd></div>
+            </dl>
+          </aside>
+        </div>
+      </article>
+      -->
+
+    </div>
+  </section>
+
+  <!-- ================= [PROCESS] ================= -->
+  <section id="process">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">Process</p>
+        <h2>Production Process</h2>
+      </div>
+      <p class="sec-intro">Generated video is inexpensive to test and costly to finalize. Every ad moves through the same four rungs, and each rung is reviewed and approved before the next is paid for.</p>
+    </div>
+
+    <!-- Bar widths are to scale against the final (240 credits = 100%): draft 45/240 = 18.75%, one still 2.25/240 = 0.94%. -->
+    <ol class="rungs">
+      <li class="rung">
+        <div><span class="eyebrow">Rung 1</span><h3>Concept</h3></div>
+        <div class="rung-body">
+          <div class="track"><span class="bar" style="width:2px"></span></div>
+          <p>A written pitch covering premise, props, visual style, casting options and music.</p>
+        </div>
+      </li>
+      <li class="rung">
+        <div><span class="eyebrow">Rung 2</span><h3>Stills</h3></div>
+        <div class="rung-body">
+          <div class="track"><span class="bar" style="width:max(0.94%, 5px)"></span></div>
+          <p>Character portraits and a reference still for each scene.</p>
+        </div>
+      </li>
+      <li class="rung">
+        <div><span class="eyebrow">Rung 3</span><h3>Draft cut</h3></div>
+        <div class="rung-body">
+          <div class="track"><span class="bar" style="width:18.75%"></span><span class="hand hand-note"><svg class="pen" viewBox="0 0 64 30" aria-hidden="true"><path d="M60 8 C 44 22, 26 22, 6 14"/><path d="M17 6 L 5 14 L 16 24"/></svg>catch problems here</span></div>
+          <p>A low-resolution edit with voice-over, music, captions and end card.</p>
+        </div>
+      </li>
+      <li class="rung">
+        <div><span class="eyebrow">Rung 4</span><h3>Final</h3></div>
+        <div class="rung-body">
+          <div class="track"><span class="bar full"><span class="hand">not here</span></span></div>
+          <p>Approved drafts finished at 1080p.</p>
+        </div>
+      </li>
+    </ol>
+    <p class="scale-note">Bar length shows the relative cost of each rung, drawn to scale.</p>
+
+    <div class="process-cols">
+      <p class="statement">An audit found <span class="circled">20%<svg class="pen" viewBox="0 0 140 70" preserveAspectRatio="none" aria-hidden="true"><path d="M74 7 C 34 3, 6 18, 8 36 C 10 56, 46 66, 80 64 C 112 62, 134 48, 132 32 C 130 14, 98 4, 56 8"/></svg></span> of credits were spent on work that never shipped.</p>
+      <p class="audit">A November review of every production log traced nearly all of that waste to a single cause: paying for a step before the less expensive step beneath it had been reviewed. I restructured the process into the four-rung model above, and every ad delivered since has come in at or under its approved quote.</p>
+      <div class="ai">
+        <h3>How AI fits in</h3>
+        <p>I manage the pipeline using AI agents in Claude Code, which draft prompts, run build scripts and complete a first quality pass. I set the creative direction, approve every paid step and make the final decision on what ships.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= [BEYOND] ================= -->
+  <section id="beyond">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">Content and search</p>
+        <h2>Beyond Video</h2>
+      </div>
+    </div>
+
+    <div class="rows">
+      <article class="row">
+        <div>
+          <p class="eyebrow">Research · Oct 2026</p>
+          <h3>An AI search practice for the agency</h3>
+        </div>
+        <div class="row-body">
+          <p>Customers increasingly receive answers from AI before visiting a website. I researched how Google's AI-generated answers, ChatGPT and Claude decide which businesses to cite, and translated the findings into three documents: a team playbook, a leadership strategy brief and a client scorecard guide.</p>
+          <ul class="points">
+            <li>Defined 13 KPIs across three tiers: visibility, quality and business results.</li>
+            <li>Developed a separate playbook for each engine, plus five priority actions for each client type.</li>
+            <li>Built a single client tracker powered by free Google data.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="row">
+        <div>
+          <p class="eyebrow">Writing · Oct to Nov 2026</p>
+          <h3>Long-form content for a family law firm</h3>
+        </div>
+        <div class="row-body">
+          <p>Wrote two articles of approximately 1,750 words each in the firm's house format: a question-led headline, a concise answer up front, a local section and a five-question FAQ. Research covered a state law change effective July 2026. Both drafts are currently under attorney review.</p>
+          <ul class="points">
+            <li>Proposed topic options to the firm before drafting.</li>
+            <li>Wrote three explainer video scripts, informed by competitor research and approved as written. The animated series is now in production.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="row">
+        <div>
+          <p class="eyebrow">System · Sept 2026</p>
+          <h3>A video SEO system</h3>
+        </div>
+        <div class="row-body">
+          <p>A repeatable framework for publishing short-form video with optimized metadata: keyword research, a metadata pack for each video, a validation script that checks every pack against platform limits, and a tracking sheet with naming and UTM conventions. Organic and paid placements run as separate tracks, since paid placements do not build organic ranking. The validation script includes its own test suite, and the system is ready for its first campaign.</p>
+        </div>
+      </article>
+
+      <article class="row">
+        <div>
+          <p class="eyebrow">Training · Oct 2026</p>
+          <h3>A field guide for the team</h3>
+        </div>
+        <div class="row-body">
+          <p>Created the AI Mitigation Cheat Sheet: ten rules, a fix for each common sign of AI generation, and a pre-flight checklist for anyone who briefs, prompts, reviews or approves a generated ad. It is accompanied by a 15-slide training deck.</p>
+        </div>
+      </article>
+
+      <!-- TEMPLATE: ROW. Copy from <article class="row"> to </article>, paste it above this comment, then change the text.
+      <article class="row">
+        <div>
+          <p class="eyebrow">Kind of work · Month Year</p>
+          <h3>Title of the work</h3>
+        </div>
+        <div class="row-body">
+          <p>What it is, who it was for and what it produced.</p>
+          <ul class="points">
+            <li>One specific detail.</li>
+          </ul>
+        </div>
+      </article>
+      -->
+    </div>
+  </section>
+
+  <!-- ================= [TOOLS] ================= -->
+  <section id="tools">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">Tools</p>
+        <h2>Tools and Platforms</h2>
+      </div>
+    </div>
+    <ul class="tools">
+      <li>Claude Code</li>
+      <li>Higgsfield (Seedance)</li>
+      <li>ElevenLabs</li>
+      <li>Envato</li>
+      <li>GitHub</li>
+      <li>WordPress</li>
+      <li>Google Workspace</li>
+    </ul>
+  </section>
+
+  <!-- [FOOTER] -->
+  <footer id="contact">
+    <div class="contact">
+      <p class="eyebrow">Contact</p>
+      <p class="contact-line"><a href="mailto:kylersun44@gmail.com">kylersun44@gmail.com</a> · <a href="https://www.linkedin.com/in/kyler-sun" target="_blank" rel="noopener">linkedin.com/in/kyler-sun</a></p>
+    </div>
+    <div class="fine">
+      <p>Client names are withheld and clips are shown without their end cards.</p>
+      <p>All people shown in these ads are AI-generated performers, not real patients, students or staff.</p>
+    </div>
+  </footer>
+
+</div>
+<script>
+(function () {
+  var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // In-page links scroll inside this page instead of changing the address.
+  document.querySelectorAll('a[href^="#"]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      var t = document.getElementById(a.getAttribute('href').slice(1));
+      if (!t) return;
+      e.preventDefault();
+      t.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'start' });
+    });
+  });
+
+  // The reel plays silently on a loop; the button pauses it. It stays paused for visitors who ask for less motion.
+  var reel = document.getElementById('reel');
+  var btn = document.getElementById('reel-toggle');
+  if (reel && btn) {
+    var sync = function () { btn.textContent = reel.paused ? 'Play reel' : 'Pause reel'; };
+    btn.addEventListener('click', function () { if (reel.paused) { reel.play(); } else { reel.pause(); } });
+    reel.addEventListener('play', sync);
+    reel.addEventListener('pause', sync);
+    if (calm) { reel.removeAttribute('autoplay'); reel.pause(); }
+    else { var p = reel.play(); if (p && p.catch) { p.catch(sync); } }
+    sync();
+  }
+
+  // The photo: shown once media/photo.jpg loads. Until then the box keeps its "Your photo" label.
+  var shot = document.querySelector('.photo img');
+  if (shot) {
+    var shown = function () { if (shot.naturalWidth) { shot.parentNode.classList.add('has-photo'); } };
+    if (shot.complete) { shown(); } else { shot.addEventListener('load', shown); }
+  }
+})();
+</script>
+</body>
+</html>
